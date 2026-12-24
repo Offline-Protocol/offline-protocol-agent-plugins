@@ -1,6 +1,6 @@
 {
   "name": "offline-protocol",
-  "version": "0.1.10",
+  "version": "0.1.11",
   "description": "Build local device workflows with Offline Protocol. Find SDK packages, read integration guides, plan an implementation, and scaffold a project.",
   "contextFileName": "plugins/offline-protocol/skills/build-with-offline-protocol/SKILL.md",
   "mcpServers": {
@@ -8,7 +8,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@offline-protocol/cli@0.5.1",
+        "@offline-protocol/cli@0.6.0",
         "mcp",
         "serve"
       ]
